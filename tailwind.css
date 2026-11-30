@@ -1220,6 +1220,10 @@ body {
   margin-left: 0.75rem;
 }
 
+.ml-5 {
+  margin-left: 1.25rem;
+}
+
 .ml-9 {
   margin-left: 2.25rem;
 }
@@ -4871,6 +4875,10 @@ body {
 
   .md\:hidden {
     display: none;
+  }
+
+  .md\:h-10 {
+    height: 2.5rem;
   }
 
   .md\:h-12 {
