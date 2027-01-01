@@ -1,8 +1,10 @@
+```javascript
 document.addEventListener("DOMContentLoaded", () => {
-  // Check if user already made a choice (Remove this line if you want it on EVERY load)
+
+  // Check if user already made a choice
   if (localStorage.getItem("cookieConsent")) return;
 
-  const modalHTML = `
+  const modalHTML = ``
     <style>
       #cookie-modal {
         position: fixed;
@@ -14,9 +16,11 @@ document.addEventListener("DOMContentLoaded", () => {
         padding: 1rem;
         background: rgb(0 0 0 / 75%);
         backdrop-filter: blur(8px);
+        cursor: auto;
       }
 
       #cookie-modal .cookie-modal-card {
+        position: relative;
         width: 100%;
         max-width: 32rem;
         padding: clamp(1.5rem, 5vw, 2rem);
@@ -47,6 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
         font-weight: 500;
         text-decoration: underline;
         text-underline-offset: 3px;
+        cursor: pointer !important;
       }
 
       #cookie-modal .cookie-modal-actions {
@@ -65,8 +70,10 @@ document.addEventListener("DOMContentLoaded", () => {
         font: inherit;
         font-size: 0.875rem;
         font-weight: 600;
-        cursor: pointer;
-        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+        cursor: pointer !important;
+        transition: background-color 160ms ease,
+                    border-color 160ms ease,
+                    color 160ms ease;
       }
 
       #cookie-modal #cookie-reject {
@@ -94,6 +101,19 @@ document.addEventListener("DOMContentLoaded", () => {
         outline-offset: 3px;
       }
 
+      /* Custom cursor visibility */
+      body:has(#cookie-modal) #cursor,
+      body:has(#cookie-modal) .custom-cursor,
+      body:has(#cookie-modal) .cursor-dot,
+      body:has(#cookie-modal) .cursor-outline,
+      body:has(#cookie-modal) #cursor-dot,
+      body:has(#cookie-modal) #cursor-outline,
+      body:has(#cookie-modal) #cursorRing,
+      body:has(#cookie-modal) #cursorDot {
+        z-index: 10001 !important;
+        pointer-events: none !important;
+      }
+
       @media (max-width: 420px) {
         #cookie-modal .cookie-modal-actions {
           flex-direction: column;
@@ -104,11 +124,22 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       }
     </style>
-    <div id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title" aria-describedby="cookie-modal-description">
+
+    <div id="cookie-modal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="cookie-modal-title"
+         aria-describedby="cookie-modal-description">
+
       <div class="cookie-modal-card">
-        <h3 id="cookie-modal-title">We value your privacy</h3>
+
+        <h3 id="cookie-modal-title">
+          We value your privacy
+        </h3>
+
         <p id="cookie-modal-description">
-          We use cookies to enhance your browsing experience, serve personalized content, and analyze our traffic.
+          We use cookies to enhance your browsing experience,
+          serve personalized content, and analyze our traffic.
           Read our <a href="/cookie-policy">Cookie Policy</a>.
         </p>
 
@@ -116,10 +147,12 @@ document.addEventListener("DOMContentLoaded", () => {
           <button id="cookie-reject" type="button">
             Reject All
           </button>
+
           <button id="cookie-accept" type="button">
             Accept Cookies
           </button>
         </div>
+
       </div>
     </div>
   `;
@@ -132,15 +165,27 @@ document.addEventListener("DOMContentLoaded", () => {
   const rejectBtn = document.getElementById("cookie-reject");
 
   const handleConsent = (choice) => {
+
     localStorage.setItem("cookieConsent", choice);
+
     modal.remove();
-    
+
     if (choice === "accepted") {
-      // Trigger your analytics/tracking scripts here (e.g., Google Analytics, Meta Pixel)
+      // Load analytics/tracking scripts here
       console.log("Cookies accepted: Loading tracking scripts...");
+    }
+
+    if (choice === "rejected") {
+      console.log("Cookies rejected.");
     }
   };
 
-  acceptBtn.addEventListener("click", () => handleConsent("accepted"));
-  rejectBtn.addEventListener("click", () => handleConsent("rejected"));
+  acceptBtn.addEventListener("click", () => {
+    handleConsent("accepted");
+  });
+
+  rejectBtn.addEventListener("click", () => {
+    handleConsent("rejected");
+  });
+
 });
