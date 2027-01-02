@@ -1,38 +1,44 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.scalixomedia.com" }],
+      "destination": "https://scalixomedia.com/:path*",
+      "permanent": true
+    },
+
+    { "source": "/service",         "destination": "/", "permanent": true },
+    { "source": "/service.html",    "destination": "/", "permanent": true },
+
+    { "source": "/perfomance",      "destination": "/performance", "permanent": true },
+    { "source": "/perfomance.html", "destination": "/performance", "permanent": true },
+
+    { "source": "/influencer",      "destination": "/influncer", "permanent": true }
+  ],
+
   "rewrites": [
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/about/", "destination": "/about.html" },
-    { "source": "/blog", "destination": "/blog.html" },
-    { "source": "/blog/", "destination": "/blog.html" },
-    { "source": "/branding", "destination": "/branding.html" },
-    { "source": "/branding/", "destination": "/branding.html" },
-    { "source": "/careers", "destination": "/careers.html" },
-    { "source": "/careers/", "destination": "/careers.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/contact/", "destination": "/contact.html" },
-    { "source": "/Faq", "destination": "/Faq.html" },
-    { "source": "/Faq/", "destination": "/Faq.html" },
-    { "source": "/faq", "destination": "/Faq.html" },
-    { "source": "/faq/", "destination": "/Faq.html" },
-    { "source": "/influncer", "destination": "/influncer.html" },
-    { "source": "/influncer/", "destination": "/influncer.html" },
-    { "source": "/influencer", "destination": "/influncer.html" },
-    { "source": "/influencer/", "destination": "/influncer.html" },
-    { "source": "/performance", "destination": "/performance.html" },
-    { "source": "/performance/", "destination": "/performance.html" },
-    { "source": "/portfolio", "destination": "/portfolio.html" },
-    { "source": "/portfolio/", "destination": "/portfolio.html" },
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/privacy/", "destination": "/privacy.html" },
-    { "source": "/seo", "destination": "/seo.html" },
-    { "source": "/seo/", "destination": "/seo.html" },
-    { "source": "/sitemap", "destination": "/sitemap.html" },
-    { "source": "/sitemap/", "destination": "/sitemap.html" },
-    { "source": "/socialmedia", "destination": "/socialmedia.html" },
-    { "source": "/socialmedia/", "destination": "/socialmedia.html" },
-    { "source": "/terms", "destination": "/terms.html" },
-    { "source": "/terms/", "destination": "/terms.html" },
-    { "source": "/web", "destination": "/web.html" },
-    { "source": "/web/", "destination": "/web.html" }
+    { "source": "/faq", "destination": "/Faq.html" }
+  ],
+
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css|js)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    },
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|webp|svg|ico)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000" }]
+    }
   ]
 }

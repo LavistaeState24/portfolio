@@ -10,83 +10,83 @@
 
   <!-- Main pages -->
   <url>
-    <loc>https://scalixomedia.com/about.html</loc>
+    <loc>https://scalixomedia.com/about</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/portfolio.html</loc>
+    <loc>https://scalixomedia.com/portfolio</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/contact.html</loc>
+    <loc>https://scalixomedia.com/contact</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.8</priority>
   </url>
 
   <!-- Company -->
   <url>
-    <loc>https://scalixomedia.com/careers.html</loc>
+    <loc>https://scalixomedia.com/careers</loc>
     <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/blog.html</loc>
+    <loc>https://scalixomedia.com/blog</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/Faq.html</loc>
+    <loc>https://scalixomedia.com/faq</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.5</priority>
   </url>
 
   <!-- Services -->
   <url>
-    <loc>https://scalixomedia.com/socialmedia.html</loc>
+    <loc>https://scalixomedia.com/socialmedia</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/performance.html</loc>
+    <loc>https://scalixomedia.com/performance</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/seo.html</loc>
+    <loc>https://scalixomedia.com/seo</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/web.html</loc>
+    <loc>https://scalixomedia.com/web</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/branding.html</loc>
+    <loc>https://scalixomedia.com/branding</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/influncer.html</loc>
+    <loc>https://scalixomedia.com/influncer</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
 
   <!-- Policies & site navigation -->
   <url>
-    <loc>https://scalixomedia.com/sitemap.html</loc>
+    <loc>https://scalixomedia.com/sitemap</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/privacy.html</loc>
+    <loc>https://scalixomedia.com/privacy</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://scalixomedia.com/terms.html</loc>
+    <loc>https://scalixomedia.com/terms</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.2</priority>
   </url>
