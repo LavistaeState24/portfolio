@@ -1,10 +1,9 @@
-```javascript
 document.addEventListener("DOMContentLoaded", () => {
 
   // Check if user already made a choice
   if (localStorage.getItem("cookieConsent")) return;
 
-  const modalHTML = ``
+  const modalHTML = `
     <style>
       #cookie-modal {
         position: fixed;
